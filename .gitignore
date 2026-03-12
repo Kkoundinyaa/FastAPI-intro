@@ -1,0 +1,4 @@
+node_modules/
+newenv/
+__pycache__/
+.claude/
